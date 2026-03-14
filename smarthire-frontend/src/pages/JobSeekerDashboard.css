@@ -1,0 +1,126 @@
+.jobseeker-page {
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+.jobseeker-header {
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.jobseeker-header h1 {
+  margin: 0;
+  font-size: 36px;
+  font-weight: 700;
+}
+
+.jobseeker-header p {
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.jobseeker-container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px 40px;
+}
+
+.jobseeker-message {
+  background: #fff3cd;
+  color: #856404;
+  padding: 12px 16px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.applied-section {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.applied-section h2 {
+  margin: 0;
+  color: #1e2a3a;
+}
+
+.dashboard-tabs {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.dashboard-tab-btn {
+  border: none;
+  outline: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: #e8edf7;
+  color: #1e2a3a;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.dashboard-tab-btn:hover {
+  background: #d9e4f5;
+}
+
+.active-tab {
+  background: #1e3c72;
+  color: white;
+}
+
+.jobseeker-empty {
+  background: #f8f9fc;
+  padding: 20px;
+  border-radius: 14px;
+  text-align: center;
+  color: #555;
+  font-size: 15px;
+}
+
+.applied-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.applied-card {
+  background: #fdfdfd;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.05);
+}
+
+.applied-card h3 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  color: #1e3c72;
+  font-size: 22px;
+}
+
+.applied-card p {
+  margin: 8px 0;
+  color: #333;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.applied-card strong {
+  color: #111827;
+}
